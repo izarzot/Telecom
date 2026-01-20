@@ -84,9 +84,3 @@ jupyter ≥ 1.0.0 - Para ejecutar notebooks
 jupyterlab ≥ 4.0.0 - Interfaz mejorada de Jupyter
 plotly ≥ 5.14.0 - Visualizaciones interactivas (opcional)
 
-
-🚀 Instalación
-Opción 1: Usando pip (Recomendado)
-bash# Clonar el repositorio
-git clone https://github.com/tu-usuario/telecom-churn-analysis.git
-cd telecom-churn-analysis
